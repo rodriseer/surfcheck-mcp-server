@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "surfcheck": {
+      "command": "uv",
+      "args": [
+        "run",
+        "python",
+        "C:/Users/rodri/Desktop/MCP Studies/surfcheck-mcp-server/surfcheck_server.py"
+      ]
+    }
+  }
+}
